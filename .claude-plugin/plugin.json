@@ -1,0 +1,8 @@
+{
+  "name": "webdev",
+  "version": "0.1.0",
+  "description": "Web development workflows and best practices - commits, code review, debugging, and more",
+  "author": {
+    "name": "Atila Alacan"
+  }
+}

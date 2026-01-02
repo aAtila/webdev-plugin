@@ -1,0 +1,12 @@
+{
+  "name": "webdev-dev",
+  "owner": {
+    "name": "Atila Alacan"
+  },
+  "plugins": [
+    {
+      "name": "webdev",
+      "source": "./"
+    }
+  ]
+}
